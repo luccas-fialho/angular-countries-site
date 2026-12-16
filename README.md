@@ -1,27 +1,31 @@
-# AngularCountriesSite
+# angular-countries-site
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.1.2.
+**Português** · [English](README.en.md)
 
-## Development server
+Explorador de países feito em Angular, como solução do desafio [REST Countries API with color theme switcher](https://www.frontendmentor.io/challenges/rest-countries-api-with-color-theme-switcher-5cacc469fec04111f7b848ca) do Frontend Mentor.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+🔗 **Demo:** [angular-countries-site.vercel.app](https://angular-countries-site.vercel.app)
 
-## Code scaffolding
+## Funcionalidades
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Lista de todos os países, com bandeira, população, região e capital
+- Busca por nome
+- Filtro por região
+- Página de detalhes de cada país, com nome nativo, sub-região, moedas, idiomas e países vizinhos (é possível navegar entre eles)
+- Tema claro e escuro
+- Layout para celular e computador
 
-## Build
+## Como funciona
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Os dados vêm de um arquivo `data.json` local, fornecido pelo desafio. Dois services (`CardService` e `DetailService`) transformam esses dados nos modelos usados pelos componentes, e as páginas de lista e de detalhes usam o roteamento do Angular.
 
-## Running unit tests
+## Stack
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Angular 14 · TypeScript · RxJS
 
-## Running end-to-end tests
+## Rodando localmente
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+npm install
+npm start       # http://localhost:4200
+```
